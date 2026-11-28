@@ -137,7 +137,7 @@ Always run a plugin with `-WhatIf` the first time:
 .\Settings\plugin\Import-ExchangeCertificates-Onprem-v1.0.ps1 -WhatIf
 ```
 
-### 8. Dry run
+### 8. WhatIf / Dry run
 
 ```powershell
 .\psToDo-Onprem-v1.0.ps1 -WhatIf
